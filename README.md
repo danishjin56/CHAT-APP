@@ -15,7 +15,7 @@ including text messaging and file uploads.
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/jit7445/gemin_chat_bot_frontend.git
+git clone https://github.com/danishjin56/CHAT-APP.git
 cd gemin_chat_bot_frontend
 npm install
 npm run dev
